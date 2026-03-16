@@ -1,0 +1,4 @@
+link color: ( rgb(0, 0, 226) 0%, rgb(0, 165, 80) 65%); 
+backgrounds( #013916 0%, #224C31 65%)
+text color: rgb(0, 189, 120);
+hover color: ( rgb(226, 0, 0) 0%, rgb(255, 187, 0) 85%);

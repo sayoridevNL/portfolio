@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Bramlaser.nl</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="shortcut icon" href="../images/logo.png" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo-link">
+            <div class="logo"></div>
+        </a>
+        <nav>
+            <ul class="header">
+                <li>
+                    <a href="index.html" class="heading">Home</a>
+                </li>
+                <li>
+                    <a href="html/projecten.html" class="heading">Projecten</a>
+                </li>
+                <li>
+                    <a href="html/over_mij.html" class="heading">Over mij</a>
+                </li>
+                <li>
+                    <a href="html/cv.html" class="heading">CV</a>
+                </li>
+                <li>
+                    <a href="html/contact.html" class="heading">Contact</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="theme-switcher">
+            <div class="theme-buttons">
+                <button onclick="toggleTheme('/css/style.css')" class="theme-btn">Main (Dark)</button>
+                <button onclick="toggleTheme('/css/style2.css')" class="theme-btn">Main (Light)</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="card welcome">
+            <h2 tabindex="0">Welkom op BramLaser.nl</h2>
+            <p tabindex="0">Ik ben Bram Muller. Een 17 jarige jongen die de opleiding software developer op MBO Rijnland
+                in Gouda.
+                Welkom op mijn site.</p>
+            <img src="/images/barm.JPG" alt="Profielfoto van Bram" tabindex="0">
+        </section>
+
+        <section class="card projects">
+            <h2 tabindex="0">Projecten</h2>
+            <ul class="project-list">
+                <li class="project-item" tabindex="0">BramLaser.nl</li>
+                <li class="project-item">
+                    <a href="http://poal.bramlaser.nl/">Poal</a>
+                </li>
+            </ul>
+        </section>
+
+        <section class="card skills">
+            <h2 tabindex="0">Vaardigheden</h2>
+            <p tabindex="0">Ik kan werken met HTML en CSS. Ik kan sites stylen en het skelet van een site bouwen.</p>
+            <p tabindex="0">Ook weet ik de basis van Javascript zoals variabelen, console.log, function, if else, switch
+                en for
+                loops.</p>
+            <img src="/images/codes.png" alt="Programmeervaardigheden" tabindex="0">
+        </section>
+
+        <section class="card about">
+            <h2 tabindex="0">Over mij</h2>
+            <p tabindex="0">Ik ben Bram Muller. Ik ben 17 jaar oud en ben een jongen. Ik woon in Nieuwerkerk aan den
+                ijssel samen met
+                mijn ouders. Ik hou van voetballen, gamen en programmeren.</p>
+            <p tabindex="0">Ik zit nu op MBO Rijnland in Gouda en volg de opleiding Software developer op niveau 4. Ik
+                heb een tl
+                diploma die ik gehaald heb op het passer college in Rotterdam. Daarvoor zat ik op de montesorri school
+                in nieuwerkerk aan den ijssel.</p>
+            <img src="/images/barm2.jpg" alt="Profielfoto van Bram" tabindex="0">
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-title">
+            <h1>Bramlaser.nl</h1>
+        </div>
+        <div class="social-links">
+            <a href="https://x.com/sayoridev?t=ewLgGbh0IRS_F3bCleZD5A&s=09" target="_blank" rel="noopener noreferrer">
+                <div class="twitter" aria-label="Twitter"></div>
+            </a>
+            <a href="mailto:bram@caki.nl" target="_blank" rel="noopener noreferrer">
+                <div class="mail" aria-label="Email"></div>
+            </a>
+        </div>
+    </footer>
+
+    <script src="/javascript/script.js"></script>
+</body>
+
+</html>
